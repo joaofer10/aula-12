@@ -21,10 +21,16 @@
     }
 }
 
-#resultado-api{
-    display: block;
-    gap: 10px;
+
+
+#top{
+    display: flex;
+    margin-bottom: 10px;
 }
+#down{
+    display: flex;
+}
+
 .char-card{
     background-color: #1e293b;
     border: 2px solid #84cc16;
